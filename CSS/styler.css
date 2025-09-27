@@ -1,0 +1,30 @@
+/* tag element selector */
+/* h1{
+    background-color: pink;
+}
+ul{
+    background-color: aquamarine;
+}
+h2{
+    background-color: blue;
+} */
+
+/* id based selection */
+
+/* #first{
+    background-color: navajowhite;
+}
+#second{
+    background-color: beige;
+} */
+
+/* Class based selection */
+/* .third{
+    background-color: greenyellow;
+} */
+
+/* Group Based selection */
+
+.third , #first {
+    background-color: brown;
+}

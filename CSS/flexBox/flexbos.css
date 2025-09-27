@@ -1,0 +1,38 @@
+.container{
+    background-color: antiquewhite;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+/*  justify content main axis ke around kaam krta h
+    main axis decide kon krega, apka flex direction */
+    /* align items work around cross axis */
+
+
+    .box{
+        height: 100px;
+        width: 100px;
+       
+    }
+    .first{
+        background-color: yellow;
+        /* flex-basis: 200px;  size ko override kr dega */
+        /* flex-grow: 1;  bacha hua part isko mil jayega */
+    }
+    .second{
+        background-color: green;
+        /* flex-grow: 2;  1st wle se jyada part isse milega*/
+        /* flex-shrink: 2; */
+        align-self: flex-start;
+    }
+    .third{
+        background-color: red;
+        /* flex-grow: 3; */
+    }
+    .fourth{
+        background-color: greenyellow;
+    }
